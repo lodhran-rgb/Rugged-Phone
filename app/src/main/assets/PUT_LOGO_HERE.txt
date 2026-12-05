@@ -1,0 +1,3 @@
+Put the Safe City Lodhran logo here, named exactly: logo.png
+(square PNG, transparent or white background, at least 256x256 pixels)
+Path in the project: app/src/main/assets/logo.png
